@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <title>Order Summary</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+
+<body onload="displaySummary()">
+    <div class="container">
+        <h2>Order Summary</h2>
+        <p><strong>Customer Name:</strong> <span id="displayName"></span></p>
+        <p><strong>Product:</strong> <span id="displayProduct"></span></p>
+        <p><strong>Quantity:</strong> <span id="displayQty"></span></p>
+        <p><strong>Total Amount:</strong> PHP <span id="displayTotal"></span></p>
+        <p><strong>Pickup Method:</strong> <span id="displayPickup"></span></p>
+        <p id="addrRow" style="display:none;"><strong>Address:</strong> <span id="displayAddress"></span></p>
+
+        <hr>
+        <h3 style="color: #4CAF50;">Thank you for supporting Vent It Out!</h3>
+        <button onclick="window.location.href='preorder.html'">Place Another Order</button>
+    </div>
+
+    <script src="scripts.js"></script>
+</body>
+
+</html>

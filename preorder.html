@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <title>Pre-Order Form</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+    <div class="container">
+        <h2>Science Project Pre-Order</h2>
+
+        <p><strong>Vent It Out</strong> is a localized smoke filtration system designed to reduce air pollution. Using a combination of HEPA and Activated Carbon filters, it effectively captures harmful particles and odors from the air. This prototype is
+            ideal for small indoor spaces or specific localized pollution sources. It aims to provide a cost-effective solution for cleaner air in student environments.</p>
+
+        <div id="errorMsg" class="error"></div>
+
+        <form id="orderForm" onsubmit="return handleOrder()">
+            <label>Name:</label>
+            <input type="text" id="name">
+
+            <label>Product Variant:</label>
+            <select id="variant">
+                <option value="">Select</option>
+                <option value="Standard Unit (PHP 1500)">Standard Unit (PHP 1500)</option>
+                <option value="Pro Unit with Extra Filter (PHP 1850)">Pro Unit with Extra Filter (PHP 1850)</option>
+            </select>
+
+            <label>Quantity:</label>
+            <input type="number" id="quantity">
+
+            <label>Pickup Method:</label>
+            <select id="pickup" onchange="toggleAddress()">
+                <option value="">Select</option>
+                <option value="Delivery">Delivery</option>
+                <option value="Meetup">Meetup</option>
+            </select>
+
+            <label id="addrLabel">Address (for delivery only):</label>
+            <input type="text" id="address">
+
+            <label>
+                <input type="checkbox" id="terms"> I accept terms 
+            </label>
+            <br><br>
+
+            <button type="button" onclick="loadPreviousOrder()">Load Previous Order</button>
+            <button type="submit">Submit</button>
+        </form>
+    </div>
+
+    <script src="scripts.js"></script>
+</body>
+
+</html>
